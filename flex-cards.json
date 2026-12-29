@@ -101,7 +101,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -109,7 +109,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -131,8 +131,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -219,7 +219,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -340,7 +340,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -348,7 +348,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -370,8 +370,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -458,7 +458,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -579,7 +579,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -587,7 +587,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -609,8 +609,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -697,7 +697,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -818,7 +818,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -826,7 +826,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -848,8 +848,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -936,7 +936,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -1057,7 +1057,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1065,7 +1065,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -1087,8 +1087,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -1175,7 +1175,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -1188,7 +1188,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://catherine.cardtaiwan.com/img/card5-fcd16019.jpg",
+          "url": "https://catherine.cardtaiwan.com/img/card5-2e56a600.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
@@ -1296,7 +1296,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1304,7 +1304,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -1326,8 +1326,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -1414,7 +1414,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -1535,7 +1535,7 @@
                   "contents": [
                     {
                       "type": "image",
-                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d1.png",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d1.png",
                       "size": "20px",
                       "aspectRatio": "1:1",
                       "aspectMode": "cover",
@@ -1543,7 +1543,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "旺家官方 LINE",
+                      "text": "旺家官網",
                       "size": "xxs",
                       "weight": "bold",
                       "color": "#1F553C",
@@ -1565,8 +1565,8 @@
                   "borderColor": "#D0EADE",
                   "action": {
                     "type": "uri",
-                    "label": "旺家官方 LINE",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line2&u=https%3A%2F%2Fline.me%2Fti%2Fp%2F~%40685lsndf"
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
                   }
                 },
                 {
@@ -1653,7 +1653,7 @@
                   "action": {
                     "type": "uri",
                     "label": "分享名片",
-                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100&v=2026-12-29-2100#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2100"
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300&v=2026-12-29-2300#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-29-2300"
                   }
                 }
               ],
@@ -1666,7 +1666,7 @@
         },
         "hero": {
           "type": "image",
-          "url": "https://catherine.cardtaiwan.com/img/card7-5ea2d090.jpg",
+          "url": "https://catherine.cardtaiwan.com/img/card7-53a0718d.jpg",
           "size": "full",
           "aspectRatio": "3:4",
           "aspectMode": "cover",
