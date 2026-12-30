@@ -147,8 +147,8 @@
   .rail-arrow{position:absolute;top:0;z-index:2;width:40px;height:40px;padding:0 0 3px;
     border:1px solid rgba(124,94,50,.55);border-radius:50%;background:rgba(245,240,230,.82);color:var(--navy);
     font-size:26px;line-height:1;font-family:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 8px rgba(0,0,0,.18);
-    -webkit-tap-highlight-color:transparent;transition:opacity .2s,background .2s,top .25s ease}
+    box-shadow:0 2px 8px rgba(0,0,0,.18);
+    -webkit-tap-highlight-color:transparent;transition:opacity .2s,background .2s}
   .rail-arrow.prev{left:2px}
   .rail-arrow.next{right:2px}
   .rail-arrow:hover:not(:disabled){background:rgba(245,240,230,.96);color:var(--brown)}
@@ -264,7 +264,6 @@
   html.has-js img:not(.loaded){opacity:0}
 
   /* 置中的卡片陰影加深（只動 box-shadow，不碰 transform，避免影響 scroll-snap） */
-  .card{transition:box-shadow .25s}
   .card.is-center{box-shadow:0 12px 32px rgba(0,0,0,.20)}
 
   /* ── 桌機滑鼠拖曳捲動（按住左鍵拖＝捲動頁面）──
@@ -349,7 +348,7 @@
         display:grid;grid-template-columns:1.4fr 1fr;gap:10px;
         padding:10px 16px calc(10px + env(safe-area-inset-bottom));
         background:linear-gradient(180deg,rgba(245,240,230,.82) 0%,rgba(245,240,230,.97) 40%);
-        backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+        
         border-top:1px solid rgba(43,40,36,.10)}
   .dock .btn{flex-direction:row;gap:8px;min-height:48px;padding:12px 8px;font-size:14px;font-weight:800}
   /* 底部常駐列：靜止 1.5 秒後自動收起（不再蓋住下方內容），一捲動／拖曳就滑出來。
@@ -413,7 +412,7 @@
           margin-left:-22px;margin-right:-22px;
           padding:14px 22px calc(16px + env(safe-area-inset-bottom));
           background:linear-gradient(180deg,rgba(245,240,230,.70) 0%,rgba(245,240,230,.97) 45%);
-          backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+          
           border-top:1px solid rgba(43,40,36,.10)}
   #shareScreen .ss-bar button{margin:0 auto}
   /* 「用 LINE 開啟並分享」連結：外觀與 #shareScreen button 一致（它是 <a>，不是 button） */
@@ -777,7 +776,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b493';
+const BUILD = 'b497';
 const PAGE_VER = '2026-12-30-1930' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
@@ -1912,6 +1911,9 @@ function bindRail(){
   const FINE = !!(window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches);
   const MORE_TXT = FINE ? '點左右箭頭看更多' : '左右滑動看更多';
   let shown = -1;
+  /* 效能：卡片中心位置只在版面變動時量一次，捲動中不再每個畫面讀 offsetLeft／offsetWidth（避免強制重排） */
+  let centers = [];
+  const measure = () => { centers = [...rail.children].map(c => c.offsetLeft - rail.offsetLeft + c.offsetWidth / 2); };
   /* 輪播列高度＝目前這張卡的高度（不再被最高那張撐出空白） */
   const syncRailH = () => {
     const c = rail.children[Math.max(0, shown)]; if(!c) return;
@@ -1919,24 +1921,25 @@ function bindRail(){
     rail.style.boxSizing = 'border-box';
     rail.style.height = Math.ceil(c.offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom)) + 'px';
   };
-  try{ if(window.ResizeObserver){ const ro = new ResizeObserver(() => { syncRailH(); try{ updateArrows(); }catch(e){} });
+  try{ if(window.ResizeObserver){ const ro = new ResizeObserver(() => { measure(); syncRailH(); try{ updateArrows(); }catch(e){} });
        [...rail.children].forEach(c => ro.observe(c)); } }catch(e){}
-  window.addEventListener('resize', () => syncRailH());
+  window.addEventListener('resize', () => { measure(); syncRailH(); });
+  let syncT = null;
+  const scheduleSync = () => { clearTimeout(syncT); syncT = setTimeout(syncRailH, 140); };   /* 高度等滑動停下再調，不在滑動中途改版面 */
   const setCount = () => {
     /* 取「中心最接近滑動視窗中心」的那一張當目前頁碼。
        原本的判斷是「中心在視窗左半邊就算過關」→ 最後一張永遠過不了中線，
        所以舊版會停在 6/7 數不到最後一張。 */
     const mid = rail.scrollLeft + rail.clientWidth / 2;
     let best = 0, bestD = Infinity;
-    [...rail.children].forEach((c, i) => {
-      /* offsetLeft 是相對 offsetParent，要扣掉 rail 自己的位移才能跟 mid 比 */
-      const center = c.offsetLeft - rail.offsetLeft + c.offsetWidth / 2;
+    if(centers.length !== rail.children.length) measure();
+    centers.forEach((center, i) => {
       const d = Math.abs(center - mid);
       if(d < bestD){ bestD = d; best = i; }
     });
     if(best === shown) return;
     shown = best;
-    syncRailH();
+    if(shown < 0 || !rail.style.height) syncRailH(); else scheduleSync();
     if(dots.length){
       dots.forEach((d, i) => {
         d.classList.toggle('on', i === best);
@@ -2008,7 +2011,8 @@ function bindRail(){
     ticking = true;
     (window.requestAnimationFrame || setTimeout)(() => { ticking = false; setCount(); });
   }, {passive:true});
-  setCount();
+  try{ rail.addEventListener('scrollend', () => { clearTimeout(syncT); syncRailH(); }); }catch(e){}
+  measure(); setCount();
 }
 bindRail();
 </script>
@@ -2394,15 +2398,14 @@ bindRail();
 /* bars-v4：上下按鈕列＝淺色條（和深色主體分開），按鈕用有色底＋白字（比照 Benson 的做法） */
 .topbar{background:linear-gradient(180deg,rgb(245,240,230) 78%,rgba(245,240,230,.9) 100%);border-bottom:1px solid rgba(43,40,36,.14)}
 .topbar button{background:#fff;color:#2B2824;border:1px solid rgba(43,40,36,.30);box-shadow:0 1px 2px rgba(43,40,36,.14)}
-.dock{background:linear-gradient(180deg,rgba(245,240,230,.90) 0%,rgb(245,240,230) 40%);border-top:1px solid rgba(43,40,36,.14);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.dock{background:linear-gradient(180deg,rgba(245,240,230,.90) 0%,rgb(245,240,230) 40%);border-top:1px solid rgba(43,40,36,.14)}
 .dock .btn.line{background:linear-gradient(180deg,#3A352F,#2B2824);color:#fff;border-color:transparent;box-shadow:0 3px 0 rgba(31,28,25,.55),0 6px 12px rgba(0,0,0,.16)}
 .dock .btn.tel{background:linear-gradient(180deg,#8A6A3A,#7A5C31);color:#fff;border-color:transparent;box-shadow:0 3px 0 rgba(70,50,22,.55),0 6px 12px rgba(0,0,0,.16)}
 .slogan i{color:#F0E4CC}
 </style>
 <style id="round8">
 /* round8（2026-12-30）：首圖引號同行、輪播列高度跟卡、三數字一行、線條圖示 */
-.rail{overflow-y:hidden;transition:height .25s ease}
-@media (prefers-reduced-motion:reduce){.rail{transition:none}}
+.rail{overflow-y:hidden}
 .slogan .qline{display:inline-block;white-space:nowrap}
 .slogan .qline .big,.slogan .qline i{display:inline;font-size:16px;line-height:1.75}
 .slogan .qline i{font-size:20px;letter-spacing:0;margin:0 .2em;font-family:var(--serif)}
