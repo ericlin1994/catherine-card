@@ -140,7 +140,7 @@
   .sec-title em{font-style:normal;color:var(--brown-text)}
 
   /* ── 橫向卡片輪播（對應原圖 1/7～7/7） ── */
-  .rail{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;scrollbar-width:none}
+  .rail{display:flex;align-items:stretch;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 16px;scrollbar-width:none}
   .rail::-webkit-scrollbar{display:none}
   /* 左右箭頭（JS 在 bindRail 建立）：疊在輪播列兩側、垂直置中（rail 上 4px／下 16px padding 故偏移 -6px） */
   .rail-wrap{position:relative}
@@ -776,7 +776,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b497';
+const BUILD = 'b503';
 const PAGE_VER = '2026-12-30-1930' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
@@ -1915,12 +1915,7 @@ function bindRail(){
   let centers = [];
   const measure = () => { centers = [...rail.children].map(c => c.offsetLeft - rail.offsetLeft + c.offsetWidth / 2); };
   /* 輪播列高度＝目前這張卡的高度（不再被最高那張撐出空白） */
-  const syncRailH = () => {
-    const c = rail.children[Math.max(0, shown)]; if(!c) return;
-    const cs = getComputedStyle(rail);
-    rail.style.boxSizing = 'border-box';
-    rail.style.height = Math.ceil(c.offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom)) + 'px';
-  };
+  const syncRailH = () => { rail.style.height = ''; };   /* 卡片等高（align-items:stretch，以最高那張為準），輪播列高度交給版面，不再逐張量測 */
   try{ if(window.ResizeObserver){ const ro = new ResizeObserver(() => { measure(); syncRailH(); try{ updateArrows(); }catch(e){} });
        [...rail.children].forEach(c => ro.observe(c)); } }catch(e){}
   window.addEventListener('resize', () => { measure(); syncRailH(); });
@@ -2417,6 +2412,17 @@ bindRail();
 .svc .ico svg{width:22px;height:22px}
 .grid6 div span svg{width:22px;height:22px;margin:0 auto 4px}
 .grid6 div span{font-size:0;margin-bottom:0}
+</style>
+<style id="rail-equal">
+/* 輪播 4 張等高後，內容隨高度分配：問答框、服務列、條列用 flex 平均撐開，數字方塊加高 */
+.rail .card{display:flex;flex-direction:column}
+.rail .card>h3,.rail .card>.sub,.rail .card>.grid6,.rail .card>.stats,.rail .card>.info,.rail .card>.actions{flex:none}
+.rail .card>.box{flex:1 1 auto;display:flex;flex-direction:column}
+.rail .card>.box ul.faq{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
+.rail .card>.box ul.faq li{margin:0}
+.rail .card>.svc{flex:1 1 auto;align-items:center}
+.rail .card>.creds{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
+.rail .card>.stats div{padding-top:30px;padding-bottom:30px}
 </style>
 </body>
 </html>
