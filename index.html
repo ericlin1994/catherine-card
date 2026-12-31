@@ -520,13 +520,13 @@
   .box ul.faq li{padding:0 0 11px;margin:0 0 11px;border-bottom:1px dashed rgba(43,40,36,.16)}
   .box ul.faq li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:0}
   .box ul.faq li::before{content:none}
-  .faq .q,.faq .a{position:relative;padding-left:32px;line-height:1.6}
-  .faq .q{font-size:14px;font-weight:800;color:#2B2824}
+  .faq .q,.faq .a{position:relative;padding-left:28px;line-height:1.6}
+  .faq .q{font-size:13px;font-weight:800;color:#2B2824}   /* 2026-12-31：問題一行放得下（375／390px 寬） */
   .faq .a{margin-top:4px;font-size:13.5px;color:#4A433A}
   .faq b{position:absolute;left:0;top:1px;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;line-height:1}
   .faq .q b{background:#2B2824}
   .faq .a b{background:#7C5E32}
-</style><ul class="faq"><li><div class="q"><b>Q</b>牆上要開多大的孔？</div><div class="a"><b>A</b>至少 5.5 × 7.5 公分。</div></li><li><div class="q"><b>Q</b>可以在兩個地方開關同一盞燈嗎？</div><div class="a"><b>A</b>可以，全系列都有這種「雙切」開關，但沒有三個地方控制的款式。</div></li><li><div class="q"><b>Q</b>USB 和 Type-C 插座能快充嗎？</div><div class="a"><b>A</b>可以，USB 孔輸出 3.0A–5A，Type-C 孔支援 20W 快充。</div></li><li><div class="q"><b>Q</b>保固多久？</div><div class="a"><b>A</b>全部產品都保固一年。</div></li></ul>
+</style><ul class="faq"><li><div class="q"><b>Q</b>牆上要開多大的孔？</div><div class="a"><b>A</b>至少 5.5 × 7.5 公分。</div></li><li><div class="q"><b>Q</b>一盞燈可以兩處開關嗎？</div><div class="a"><b>A</b>可以，全系列都有這種「雙切」開關，但沒有三個地方控制的款式。</div></li><li><div class="q"><b>Q</b>USB 和 Type-C 能快充嗎？</div><div class="a"><b>A</b>可以，USB 孔輸出 3.0A–5A，Type-C 孔支援 20W 快充。</div></li><li><div class="q"><b>Q</b>保固多久？</div><div class="a"><b>A</b>全部產品都保固一年。</div></li></ul>
       </div>
       
     </article>
@@ -782,7 +782,7 @@ let payloadFailed = false;
 
 /* 改動 flex-cards.json 後請把 BUILD 往後跳一號：
    LINE 內建瀏覽器會快取檔案，不跳號會一直送出舊版卡片 */
-const BUILD = 'b589';
+const BUILD = 'b594';
 const PAGE_VER = '2026-12-30-2030' // 每次改頁面就改這個，用來確認手機拿到的是最新版
 
 /* ═══════ FLEX_PAYLOAD_START（由 build_flex.py 自動寫入，勿手改）═══════ */
