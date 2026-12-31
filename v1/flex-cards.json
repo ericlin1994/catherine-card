@@ -1,0 +1,1717 @@
+{
+  "type": "flex",
+  "altText": "陳幸秀｜旺家全球有限公司 業務經理 電子名片",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#2B2824"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "家的底色，從材料開始",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "1 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://catherine.cardtaiwan.com/img/card1-a98306be.jpg",
+              "size": "full",
+              "aspectRatio": "3:4",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+              }
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "position": "absolute",
+              "offsetBottom": "10px",
+              "offsetEnd": "10px",
+              "paddingTop": "4px",
+              "paddingBottom": "4px",
+              "paddingStart": "10px",
+              "paddingEnd": "10px",
+              "backgroundColor": "#2B2824CC",
+              "cornerRadius": "12px",
+              "action": {
+                "type": "uri",
+                "label": "開啟名片",
+                "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "點擊看更多資訊",
+                  "size": "xs",
+                  "color": "#FFFFFF",
+                  "wrap": false,
+                  "align": "center"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "住宅、辦公、商空、室內設計都適用",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "2 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card2-9dc9468e.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "整合建材與電氣設備，一站式採購",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "3 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card3-c9b9856d.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "常備品 2–4 天出貨，全品項保固一年",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "4 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card4-be995c19.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "木地板有 11 個品牌",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "5 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card5-64689916.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "四大系列，面板材質與色彩可選",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "6 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card6-7dea1435.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      },
+      {
+        "type": "bubble",
+        "size": "mega",
+        "styles": {
+          "body": {
+            "backgroundColor": "#F5F0E6"
+          },
+          "footer": {
+            "backgroundColor": "#F5F0E6"
+          }
+        },
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "手機・LINE・Email 都能聯絡",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#E8DEC9",
+              "wrap": false,
+              "margin": "none",
+              "align": "center",
+              "gravity": "center"
+            }
+          ],
+          "spacing": "none",
+          "paddingAll": "0px",
+          "backgroundColor": "#2B2824",
+          "height": "26px",
+          "justifyContent": "center"
+        },
+        "footer": {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "7 / 7",
+              "size": "xxs",
+              "weight": "regular",
+              "color": "#5C5A4A",
+              "wrap": false,
+              "margin": "none",
+              "align": "center"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-line-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "LINE",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "LINE",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=line&u=https%3A%2F%2Fline.me%2Fti%2Fp%2FrqZH4_aT3C"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-globe-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "旺家官網",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "旺家官網",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=official&u=https%3A%2F%2Fwww.wonjia-global.com%2F"
+                  }
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-tel-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "撥打電話",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "撥打電話",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=tel&u=tel%3A0939135341"
+                  }
+                }
+              ],
+              "spacing": "sm"
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "contents": [
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "contents": [
+                    {
+                      "type": "image",
+                      "url": "https://catherine.cardtaiwan.com/img/icon-share-d2.png",
+                      "size": "20px",
+                      "aspectRatio": "1:1",
+                      "aspectMode": "cover",
+                      "flex": 0
+                    },
+                    {
+                      "type": "text",
+                      "text": "分享名片",
+                      "size": "xxs",
+                      "weight": "bold",
+                      "color": "#2B2824",
+                      "wrap": true,
+                      "align": "center"
+                    }
+                  ],
+                  "spacing": "xs",
+                  "paddingAll": "10px",
+                  "background": {
+                    "type": "linearGradient",
+                    "angle": "90deg",
+                    "startColor": "#D3B88A",
+                    "endColor": "#C5A775"
+                  },
+                  "cornerRadius": "100px",
+                  "flex": 1,
+                  "borderWidth": "1px",
+                  "borderColor": "#DAC39D",
+                  "action": {
+                    "type": "uri",
+                    "label": "分享名片",
+                    "uri": "https://liff.line.me/2011946176-OWaDN0zD?share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030&v=2026-12-30-2030#share=1&c=catherine&src=https%3A%2F%2Fcatherine.cardtaiwan.com%2Fflex-cards.json%3Fv%3D2026-12-30-2030"
+                  }
+                }
+              ],
+              "spacing": "none",
+              "margin": "sm"
+            }
+          ],
+          "spacing": "sm",
+          "paddingAll": "10px"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://catherine.cardtaiwan.com/img/card7-4826ecbb.jpg",
+          "size": "full",
+          "aspectRatio": "3:4",
+          "aspectMode": "cover",
+          "action": {
+            "type": "uri",
+            "label": "開啟名片",
+            "uri": "https://liff.line.me/2011946176-OWaDN0zD?t=1&c=catherine&to=page&u=https%3A%2F%2Fliff.line.me%2F2011946176-RErH0d7G"
+          }
+        }
+      }
+    ]
+  }
+}
